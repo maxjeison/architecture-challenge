@@ -6,7 +6,7 @@ docs/refs/
 
 .claude/
 .aider.conf.yaml
-.ralph-engine
+.eklus
 ia/*
 
 # Artefatos locais / caches / editor
