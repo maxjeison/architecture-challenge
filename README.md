@@ -70,6 +70,35 @@ docker compose up --build
 As portas de host de Lançamentos e Consolidado podem ser alteradas via
 `LANCAMENTOS_PORT` e `CONSOLIDADO_PORT` no `.env`.
 
+### Smoke test (healthchecks UP)
+
+Prova reproduzível (< 5 min) de que os dois serviços sobem e respondem `UP`:
+
+```bash
+cp .env.example .env            # se ainda não existir (gitignored)
+docker compose up --build -d    # sobe postgres, kafka, lancamentos e consolidado
+bash scripts/smoke-test.sh      # aguarda e valida os dois /actuator/health
+```
+
+Saída esperada:
+
+```text
+lancamentos: {"status":"UP"}
+consolidado: {"status":"UP"}
+OK: lancamentos e consolidado UP
+```
+
+Equivalente manual (após o compose):
+
+```bash
+curl localhost:8080/actuator/health   # {"status":"UP"}
+curl localhost:8081/actuator/health   # {"status":"UP"}
+```
+
+O script aceita `LANCAMENTOS_URL`, `CONSOLIDADO_URL` e `HEALTH_TIMEOUT_SECONDS`
+(default 120s) para apontar para outras portas/hosts. Para encerrar:
+`docker compose down`.
+
 ## Testes e qualidade
 
 ```bash

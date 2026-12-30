@@ -1,0 +1,10 @@
+Feature: 2026-12-29-3-lancamentos-sobe-testado
+Project: lancamentos
+Branch: eklus/lancamentos-sobe-testado
+Description: Fatia 1 — Lançamentos sobe e é testado subindo
+Completed: 2026-12-29
+
+Stories:
+- [x] US-001: `application.yml` completo (datasource/Kafka/Flyway/JDBC)
+- [x] US-002: Teste de contexto com Testcontainers (PostgreSQL + Kafka)
+- [x] US-003: Smoke test do compose (healthchecks UP)
