@@ -18,7 +18,7 @@ in any form or by any means without express written permission.
         <relativePath/>
     </parent>
 
-    <groupId>com.verx.cashflow</groupId>
+    <groupId>com.maxjeison.cashflow</groupId>
     <artifactId>consolidado</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>consolidado</name>

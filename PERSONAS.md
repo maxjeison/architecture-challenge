@@ -17,7 +17,7 @@ in any form or by any means without express written permission.
 | Directory Path     | persona_id  | display_name | Activation Log |
 | ------------------ | ----------- | ------------ | -------------- |
 | `<raiz>/ia/eklus/` | `eklus`     | Eklus        | `[Contexto: Eklus — Autonomous Coding Agent]` |
-| `.` | `verx-architecture-challenge-dev` | Verx Architecture Challenge | `[Contexto: Verx Architecture Challenge — Java 21 · Spring Boot 3 · Kafka · PostgreSQL]` |
+| `.` | `maxjeison-cashflow-dev` | Fluxo de Caixa (CQRS) | `[Contexto: Fluxo de Caixa (CQRS) — Java 21 · Spring Boot 3 · Kafka · PostgreSQL]` |
 | `repos/lancamentos/` | `lancamentos-dev` | Lançamentos (Escrita) | `[Contexto: Lançamentos (Escrita) — Java 21 · Spring Boot 3 · Kafka · PostgreSQL]` |
 | `repos/consolidado/` | `consolidado-dev` | Consolidado (Leitura) | `[Contexto: Consolidado (Leitura) — Java 21 · Spring Boot 3 · Kafka · PostgreSQL]` |
 | `repos/infra/` | `infra-dev` | Infra (Terraform/AWS) | `[Contexto: Infra (Terraform/AWS) — Terraform · AWS]` |
@@ -46,15 +46,15 @@ in any form or by any means without express written permission.
 | **activation_log_format** | `[Contexto: Eklus — Autonomous Coding Agent]` |
 | **inheritance**           | Root — no parent |
 
-### 3.2 verx-architecture-challenge-dev — Verx Architecture Challenge (Projeto Pai)
+### 3.2 maxjeison-cashflow-dev — Fluxo de Caixa (CQRS) (Projeto Pai)
 
 | Field                     | Value |
 | ------------------------- | ----- |
-| **persona_id**            | `verx-architecture-challenge-dev` |
-| **display_name**          | Verx Architecture Challenge |
+| **persona_id**            | `maxjeison-cashflow-dev` |
+| **display_name**          | Fluxo de Caixa (CQRS) |
 | **repo_path**             | `.` |
 | **active_skills**         | `architect-review`, `security-auditor`, `docker-expert`, `microservices-patterns`, `github-actions-templates` |
-| **activation_log_format** | `[Contexto: Verx Architecture Challenge — Java 21 · Spring Boot 3 · Kafka · PostgreSQL]` |
+| **activation_log_format** | `[Contexto: Fluxo de Caixa (CQRS) — Java 21 · Spring Boot 3 · Kafka · PostgreSQL]` |
 | **inheritance**           | Completa de `<raiz>/AGENTS.md` |
 
 **directory_routing:**
@@ -83,7 +83,7 @@ in any form or by any means without express written permission.
 | **repo_path**             | `repos/lancamentos/` |
 | **active_skills**         | `clean-code`, `security-auditor`, `architect-review`, `code-reviewer` |
 | **activation_log_format** | `[Contexto: Lançamentos (Escrita) — Java 21 · Spring Boot 3 · Kafka · PostgreSQL]` |
-| **inheritance**           | Completa de `verx-architecture-challenge-dev` (projeto pai) |
+| **inheritance**           | Completa de `maxjeison-cashflow-dev` (projeto pai) |
 
 **anti_patterns:**
 
@@ -101,7 +101,7 @@ in any form or by any means without express written permission.
 | **repo_path**             | `repos/consolidado/` |
 | **active_skills**         | `clean-code`, `security-auditor`, `architect-review`, `code-reviewer` |
 | **activation_log_format** | `[Contexto: Consolidado (Leitura) — Java 21 · Spring Boot 3 · Kafka · PostgreSQL]` |
-| **inheritance**           | Completa de `verx-architecture-challenge-dev` (projeto pai) |
+| **inheritance**           | Completa de `maxjeison-cashflow-dev` (projeto pai) |
 
 **anti_patterns:**
 
@@ -119,7 +119,7 @@ in any form or by any means without express written permission.
 | **repo_path**             | `repos/infra/` |
 | **active_skills**         | `clean-code`, `security-auditor`, `architect-review`, `code-reviewer` |
 | **activation_log_format** | `[Contexto: Infra (Terraform/AWS) — Terraform · AWS]` |
-| **inheritance**           | Completa de `verx-architecture-challenge-dev` (projeto pai) |
+| **inheritance**           | Completa de `maxjeison-cashflow-dev` (projeto pai) |
 
 **anti_patterns:**
 
@@ -136,7 +136,7 @@ in any form or by any means without express written permission.
 
 | Repo afetado | `project` field | Skill Activation Chain |
 | ------------ | --------------- | ---------------------- |
-| `.` | `raiz` | `backforend` → `verx-architecture-challenge-dev` |
+| `.` | `raiz` | `backforend` → `maxjeison-cashflow-dev` |
 | `repos/lancamentos/` | `lancamentos` | `backforend` → `lancamentos-dev` |
 | `repos/consolidado/` | `consolidado` | `backforend` → `consolidado-dev` |
 | `repos/infra/` | `infra` | `backforend` → `infra-dev` |

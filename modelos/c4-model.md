@@ -1,14 +1,14 @@
 # 1.9 - C4 Model: Uma arquitetura, quatro níveis de abstração
 
-**Sistema: Verx - Challenge**
+**Sistema: Fluxo de Caixa**
 
 ---
 
 ## O diagrama que não explicava nada
 
-> A Verx - Challenge recebe uma proposta de investimento e o investidor pede um diagrama da arquitetura.
+> O Fluxo de Caixa recebe uma proposta de investimento e o investidor pede um diagrama da arquitetura.
 
-A Verx - Challenge recebeu uma proposta de investimento, e o investidor pediu um diagrama da arquitetura. Roberto enviou um desenho cheio de setas, caixas sobrepostas e siglas sem legenda. A resposta veio curta: *não entendi nada, mas parece complexo*. 
+O Fluxo de Caixa recebeu uma proposta de investimento, e o investidor pediu um diagrama da arquitetura. Roberto enviou um desenho cheio de setas, caixas sobrepostas e siglas sem legenda. A resposta veio curta: *não entendi nada, mas parece complexo*. 
 
 Ana percebeu que o problema não era a arquitetura, era a comunicação dela. Um modelo simples de quatro níveis teria resolvido aquilo em quinze minutos, e talvez mudado o tom da conversa de investimento.
 

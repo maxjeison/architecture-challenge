@@ -5,7 +5,7 @@ description: "Skill do Microsserviço B — Consolidado (leitura) da solução F
 
 # consolidado-dev — Consolidado (Microsserviço B · Leitura)
 
-> Skill neta de produto (filha de `verx-architecture-challenge-dev`). Repo:
+> Skill neta de produto (filha de `maxjeison-cashflow-dev`). Repo:
 > `repos/consolidado/`. Modelo C4 e ADRs no projeto pai (raiz).
 
 ## Objetivo

@@ -8,7 +8,7 @@ in any form or by any means without express written permission.
 
 # AGENTS.md — Infra (IaC Terraform/AWS)
 
-> Repo de produto (`family: filho`). Herda de `verx-architecture-challenge-dev`
+> Repo de produto (`family: filho`). Herda de `maxjeison-cashflow-dev`
 > (projeto pai — raiz). Regras globais do motor: `<raiz>/AGENTS.md` (eklus-engine).
 
 ## Persona
@@ -17,7 +17,7 @@ in any form or by any means without express written permission.
 - **display_name:** Infra (Terraform/AWS)
 - **active_skills:** `clean-code`, `security-auditor`, `architect-review`, `code-reviewer`
 - **activation_log_format:** `[Contexto: Infra (Terraform/AWS) — Terraform · AWS]`
-- **inheritance:** Completa de `verx-architecture-challenge-dev` (projeto pai)
+- **inheritance:** Completa de `maxjeison-cashflow-dev` (projeto pai)
 
 ## Copyright e Licença
 
