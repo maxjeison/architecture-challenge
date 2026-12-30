@@ -51,6 +51,12 @@ in any form or by any means without express written permission.
   (`spring-boot-starter-actuator`, exposto em `application.yml`).
 - Compose completo em `docker-compose.yml` da raiz (build context `./repos/consolidado`).
 
+## Testes — cache offline BYOI
+
+- A imagem de teste offline BYOI vive no diretório canônico `.eklus/images/`
+  (`Dockerfile.test` + `recipes.json`, `recipe_id: test` → `mvn -o -B test`).
+  O diretório legado `.ralph/images/` foi removido — não reintroduzir.
+
 ## Logs estruturados e redação LGPD (ADR-0011)
 
 - `src/main/resources/logback-spring.xml` publica JSON no console
