@@ -32,3 +32,5 @@ in any form or by any means without express written permission.
 - `.eklus/state/` é protegido pelo harness (single-writer): não editar diretamente.
   Os arquivos canônicos (`eklus-step`, `eklus-last-branch`, `progress.txt`) são
   mantidos pelo engine via MCP (`git_branch`, `git_add`, `git_commit`, StateStore).
+- Nomenclatura canônica do motor: `eklus-engine` (CLI `eklus-cli`, sidecar
+  `eklus-mcp`). O nome legado `ralph-engine` não é usado em documentação nova.
