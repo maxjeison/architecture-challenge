@@ -15,7 +15,7 @@ in any form or by any means without express written permission.
 
 - **persona_id:** `infra-dev`
 - **display_name:** Infra (Terraform/AWS)
-- **active_skills:** `clean-code`, `security-auditor`, `architect-review`, `code-reviewer`
+- **active_skills:** `clean-code`, `security-auditor`, `architect-review`, `code-reviewer`, `terraform-infrastructure`
 - **activation_log_format:** `[Contexto: Infra (Terraform/AWS) — Terraform · AWS]`
 - **inheritance:** Completa de `maxjeison-cashflow-dev` (projeto pai)
 

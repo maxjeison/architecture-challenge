@@ -15,7 +15,7 @@ in any form or by any means without express written permission.
 
 - **persona_id:** `lancamentos-dev`
 - **display_name:** Lançamentos (Escrita)
-- **active_skills:** `clean-code`, `security-auditor`, `architect-review`, `code-reviewer`
+- **active_skills:** `clean-code`, `security-auditor`, `architect-review`, `code-reviewer`, `postgres-best-practices`, `database-migration`
 - **activation_log_format:** `[Contexto: Lançamentos (Escrita) — Java 21 · Spring Boot 3 · Kafka · PostgreSQL]`
 - **inheritance:** Completa de `maxjeison-cashflow-dev` (projeto pai)
 
