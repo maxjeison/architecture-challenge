@@ -12,6 +12,8 @@ ia/*
 # Artefatos locais / caches / editor
 __pycache__/
 *.pyc
+# Saídas canônicas do GraphRAG (regeneradas por graphrag-run.sh run)
+**/scripts/out/
 .vscode/
 tmp/
 repro/
