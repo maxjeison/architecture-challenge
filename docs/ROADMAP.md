@@ -19,7 +19,7 @@
 - ✅ **Sprint 1 5/5 concluído** — monorepo A/B, contrato CDC (`schemaVersion`), CI de produto (US-003: SAST/SCA + testes/cobertura), docker-compose e health/logging JSON (US-001..005).
 - ✅ **Dependabot (SCA) em dia** — PRs #33/#34/#35 (spring-boot-starter-parent e spring-cloud-dependencies) mergiadas em `dev`.
 - ✅ **PRD da Sprint 2 criada** — `ia/tasks/2026-11-17-3-sprint2-lancamentos-outbox.md` (POST /lancamentos + Transactional Outbox + relay in-process).
-- ⏳ **Extratores GraphRAG (índice semântico) bloqueados** — PRD `docs/prd/2026-11-12-3-prd-graphrag-extratores/`; US-001 *skipped* por falta de escrita em `/workspace` e `/workspace/ia/graphrag` (fix de permissão pendente).
+- ⏳ **Extratores GraphRAG (índice semântico) bloqueados** — PRD `docs/processo/2026-11-12-3-prd-graphrag-extratores/`; US-001 *skipped* por falta de escrita em `/workspace` e `/workspace/ia/graphrag` (fix de permissão pendente).
 - ⏳ **e2e (`./mvnw verify -Pe2e`) + correção do wrapper `./mvnw` deferidos** — o fluxo
   A→Kafka→B depende de Sprint 2 (A: `POST /lancamentos` + Outbox) e Sprint 3 (B: Inbox +
   `GET /consolidado`); o wrapper está quebrado (falta `.mvn/wrapper/maven-wrapper.properties`)
@@ -32,9 +32,9 @@ Sprint 0 **concluído**, **IaC/FinOps adiantados** e **Sprint 1 5/5 fechado**
 docker-compose completo e health/logging JSON). O próximo foco é o
 **Sprint 2 — Microsserviço A · Lançamentos** (`POST /lancamentos` + Transactional Outbox).
 
-> PRDs do Sprint 1: `docs/prd/2026-11-12-2-sprint1-fundacao-ambiente/` (US-001..005)
-> e `docs/prd/2026-11-12-4-sprint1-us003-ci/` (US-003 — CI).
-> Extratores GraphRAG (`docs/prd/2026-11-12-3-prd-graphrag-extratores/`) seguem
+> PRDs do Sprint 1: `docs/processo/2026-11-12-2-sprint1-fundacao-ambiente/` (US-001..005)
+> e `docs/processo/2026-11-12-4-sprint1-us003-ci/` (US-003 — CI).
+> Extratores GraphRAG (`docs/processo/2026-11-12-3-prd-graphrag-extratores/`) seguem
 > **bloqueados** por permissão de escrita — reabrir após fix de ambiente.
 
 ## Premissas (Sprint 0 — propostas, congeladas via ADR)
@@ -118,7 +118,7 @@ A infra é **declarada em `.tf`** (sem `terraform apply`) — ver `repos/infra/`
 
 ## Sprint 1 — Fundação e Ambiente
 
-> Estado: **5/5 concluído** — Sprint 1 fechado. Ver PRDs `docs/prd/2026-11-12-2-sprint1-fundacao-ambiente/` e `docs/prd/2026-11-12-4-sprint1-us003-ci/`.
+> Estado: **5/5 concluído** — Sprint 1 fechado. Ver PRDs `docs/processo/2026-11-12-2-sprint1-fundacao-ambiente/` e `docs/processo/2026-11-12-4-sprint1-us003-ci/`.
 
 - [x] Monorepo (estrutura dos microsserviços A e B)
 - [x] CI no GitHub Actions (estágios §1/§2 da ADR-0005 — SAST/SCA + testes/cobertura; base de release em `release.yml`) — **US-003 concluída** (`analysis.yml` CodeQL+gitleaks, `dependabot.yml` SCA, `quality.yml` testes+JaCoCo ≥ 80%)
