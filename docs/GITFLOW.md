@@ -2,9 +2,9 @@
 
 > Norma operacional única de gitflow da holding Backforend (Client-Zero). Documento
 > **não-CI**: rege o versionamento de tags e o fluxo de branches da holding.
-> Padrão **replicado** do motor `ralph-engine` (`ralph-engine/docs/GITFLOW.md`), que
+> Padrão **replicado** do motor `eklus-engine` (`eklus-engine/docs/GITFLOW.md`), que
 > por sua vez o embute nos projetos filhos. Fonte da decisão:
-> `ralph-engine/docs/adr/ADR-003-semantic-release-conventional-commits-gitflow.md`.
+> `eklus-engine/docs/adr/ADR-003-semantic-release-conventional-commits-gitflow.md`.
 
 ## 1. Modelo de branches
 
@@ -113,7 +113,7 @@ Um único workflow, disparado por `push` em `master`/`dev`, com um único job:
 1. `release` — semantic-release (versão/CHANGELOG/tag/Release).
 
 A holding não embarca imagens OCI nem binários Go: os jobs `build-push`
-(Docker/cosign) e `release-cli` (binários Go) existem apenas no `ralph-engine`
+(Docker/cosign) e `release-cli` (binários Go) existem apenas no `eklus-engine`
 e **não** se aplicam aqui. O build roda no mesmo run da tag — não há workflow
 secundário a disparar (resolve a restrição anti-loop do `GITHUB_TOKEN`).
 
