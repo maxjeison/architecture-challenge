@@ -14,7 +14,9 @@ Determinístico: varredura ordenada por path, sem timestamp, saída byte-idênti
 
 import argparse
 import json
+import os
 import re
+import tempfile
 from pathlib import Path
 
 _TYPE_RE = re.compile(
@@ -248,7 +250,23 @@ def main():
     graph = build(Path.cwd())
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps(graph, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    payload = json.dumps(graph, ensure_ascii=False, indent=2) + "\n"
+    # Escrita atômica (temp no mesmo diretório + os.replace): o regen do loop
+    # roda como `eklus` e o graph.json pré-existente pode ser owned por outro
+    # usuário (ex.: `node` no host); o rename exige apenas write no diretório
+    # (group-writable 2775), nunca write no inode do arquivo destino.
+    fd, tmp_path = tempfile.mkstemp(dir=out.parent, prefix=".graph.", suffix=".tmp")
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            f.write(payload)
+        os.chmod(tmp_path, 0o664)
+        os.replace(tmp_path, out)
+    except BaseException:
+        try:
+            os.unlink(tmp_path)
+        except OSError:
+            pass
+        raise
 
 
 if __name__ == "__main__":
