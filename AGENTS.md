@@ -13,10 +13,10 @@ in any form or by any means without express written permission.
 
 ## Persona
 
-- **persona_id:** `verx-architecture-challenge-dev`
-- **display_name:** Verx Architecture Challenge
+- **persona_id:** `maxjeison-cashflow-dev`
+- **display_name:** Fluxo de Caixa (CQRS)
 - **active_skills:** `architect-review`, `security-auditor`, `docker-expert`, `microservices-patterns`, `github-actions-templates`
-- **activation_log_format:** `[Contexto: Verx Architecture Challenge — Java 21 · Spring Boot 3 · Kafka · PostgreSQL]`
+- **activation_log_format:** `[Contexto: Fluxo de Caixa (CQRS) — Java 21 · Spring Boot 3 · Kafka · PostgreSQL]`
 - **inheritance:** Completa de `<raiz>/AGENTS.md`
 
 ## Copyright e Licença

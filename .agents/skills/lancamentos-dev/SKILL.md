@@ -5,7 +5,7 @@ description: "Skill do Microsserviço A — Lançamentos (escrita) da solução 
 
 # lancamentos-dev — Lançamentos (Microsserviço A · Escrita)
 
-> Skill neta de produto (filha de `verx-architecture-challenge-dev`). Repo:
+> Skill neta de produto (filha de `maxjeison-cashflow-dev`). Repo:
 > `repos/lancamentos/`. Modelo C4 e ADRs no projeto pai (raiz).
 
 ## Objetivo

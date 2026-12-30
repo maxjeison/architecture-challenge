@@ -8,7 +8,7 @@ in any form or by any means without express written permission.
 
 # AGENTS.md — Consolidado (Microsserviço B · Leitura)
 
-> Repo de produto (`family: filho`). Herda de `verx-architecture-challenge-dev`
+> Repo de produto (`family: filho`). Herda de `maxjeison-cashflow-dev`
 > (projeto pai — raiz). Regras globais do motor: `<raiz>/AGENTS.md` (eklus-engine).
 
 ## Persona
@@ -17,7 +17,7 @@ in any form or by any means without express written permission.
 - **display_name:** Consolidado (Leitura)
 - **active_skills:** `clean-code`, `security-auditor`, `architect-review`, `code-reviewer`
 - **activation_log_format:** `[Contexto: Consolidado (Leitura) — Java 21 · Spring Boot 3 · Kafka · PostgreSQL]`
-- **inheritance:** Completa de `verx-architecture-challenge-dev` (projeto pai)
+- **inheritance:** Completa de `maxjeison-cashflow-dev` (projeto pai)
 
 ## Copyright e Licença
 
@@ -30,7 +30,7 @@ in any form or by any means without express written permission.
 ## Contrato CDC (`lancamento.criado`)
 
 - B prova o contrato de A por um teste unitário próprio
-  (`com.verx.cashflow.consolidado.contract.LancamentoCriadoConsumerTest`) que
+  (`com.maxjeison.cashflow.consolidado.contract.LancamentoCriadoConsumerTest`) que
   desserializa o fixture JSON `src/test/resources/contracts/lancamento-criado.json`
   (espelho do corpo de `lancamento-criado.groovy` de A) — sem Stub Runner, sem
   `@SpringBootTest` e sem depender de A em execução (ADR-0015).

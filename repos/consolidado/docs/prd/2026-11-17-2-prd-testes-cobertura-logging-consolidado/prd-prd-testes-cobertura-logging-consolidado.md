@@ -60,7 +60,7 @@ completando o US-005 (structured logging + redação LGPD §2.1).
 
 ## 4. Functional Requirements
 
-- FR-1: Criar `CorrelationIdFilterTest` em `repos/consolidado/src/test/java/com/verx/cashflow/consolidado/infra/logging/`.
+- FR-1: Criar `CorrelationIdFilterTest` em `repos/consolidado/src/test/java/com/maxjeison/cashflow/consolidado/infra/logging/`.
 - FR-2: Criar `SensitiveDataMessageConverterTest` no mesmo pacote.
 - FR-3: Usar apenas dependências já presentes em `spring-boot-starter-test` (JUnit 5, Mockito, spring-test) — nenhuma dependência nova no `pom.xml`.
 - FR-4: Manter o gate JaCoCo em `0.80` (sem relaxar).

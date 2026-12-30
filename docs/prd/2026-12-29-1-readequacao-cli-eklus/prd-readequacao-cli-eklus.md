@@ -112,7 +112,7 @@ docs e scripts.
 
 ## Non-Goals
 
-- Não renomear pacotes `com.verx.cashflow` (escopo do PRD Faxina de credibilidade).
+- Não renomear pacotes Java (escopo do PRD Faxina de credibilidade).
 - Não tocar em código de negócio, Terraform, FinOps ou CI.
 - Não criar/editar `CHANGELOG.md` além da seção legada manual (o restante é machine-owned).
 

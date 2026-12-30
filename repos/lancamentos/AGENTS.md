@@ -8,7 +8,7 @@ in any form or by any means without express written permission.
 
 # AGENTS.md — Lançamentos (Microsserviço A · Escrita)
 
-> Repo de produto (`family: filho`). Herda de `verx-architecture-challenge-dev`
+> Repo de produto (`family: filho`). Herda de `maxjeison-cashflow-dev`
 > (projeto pai — raiz). Regras globais do motor: `<raiz>/AGENTS.md` (eklus-engine).
 
 ## Persona
@@ -17,7 +17,7 @@ in any form or by any means without express written permission.
 - **display_name:** Lançamentos (Escrita)
 - **active_skills:** `clean-code`, `security-auditor`, `architect-review`, `code-reviewer`
 - **activation_log_format:** `[Contexto: Lançamentos (Escrita) — Java 21 · Spring Boot 3 · Kafka · PostgreSQL]`
-- **inheritance:** Completa de `verx-architecture-challenge-dev` (projeto pai)
+- **inheritance:** Completa de `maxjeison-cashflow-dev` (projeto pai)
 
 ## Copyright e Licença
 
@@ -31,14 +31,14 @@ in any form or by any means without express written permission.
 
 - Contrato em `src/test/resources/contracts/*.groovy` (Spring Cloud Contract, ADR-0015);
   `schemaVersion` é obrigatório e fixado em `1` (asserção literal).
-- Classe-base do teste gerado: `com.verx.cashflow.lancamentos.contract.LancamentoCriadoBase`
+- Classe-base do teste gerado: `com.maxjeison.cashflow.lancamentos.contract.LancamentoCriadoBase`
   (referenciada por `spring-cloud-contract-maven-plugin` no `pom.xml`).
 - Testes de contrato sobem o contexto com
   `spring.autoconfigure.exclude=...DataSourceAutoConfiguration,...KafkaAutoConfiguration`
   e publicam no `MessageVerifierSender` + canal em memória `lancamento.criado` — sem
   banco/broker reais.
 - O canal em memória é registrado por
-  `com.verx.cashflow.lancamentos.contract.LancamentoCriadoTestChannelConfig`
+  `com.maxjeison.cashflow.lancamentos.contract.LancamentoCriadoTestChannelConfig`
   (bean `lancamento.criado` = `PollableChannel` sobre `BlockingQueue`, listado no
   `classes` do `@SpringBootTest` da base) — sem `spring-integration-core` (YAGNI).
 - O plugin gera o teste de contrato a partir de

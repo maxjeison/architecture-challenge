@@ -18,7 +18,7 @@ in any form or by any means without express written permission.
         <relativePath/>
     </parent>
 
-    <groupId>com.verx.cashflow</groupId>
+    <groupId>com.maxjeison.cashflow</groupId>
     <artifactId>lancamentos</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>lancamentos</name>
@@ -157,7 +157,7 @@ in any form or by any means without express written permission.
                 <version>4.2.1</version>
                 <extensions>true</extensions>
                 <configuration>
-                    <baseClassForTests>com.verx.cashflow.lancamentos.contract.LancamentoCriadoBase</baseClassForTests>
+                    <baseClassForTests>com.maxjeison.cashflow.lancamentos.contract.LancamentoCriadoBase</baseClassForTests>
                 </configuration>
             </plugin>
             <!-- JaCoCo — cobertura de código (ADR-0005 §2 / US-002).

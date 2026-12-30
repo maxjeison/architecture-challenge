@@ -15,7 +15,7 @@ in any form or by any means without express written permission.
 ```yaml
 repos:
   - path: .
-    persona: verx-architecture-challenge-dev
+    persona: maxjeison-cashflow-dev
     license: LICENSE
     family: filho
     tech_stack: [Structurizr C4, MADR ADRs, GitHub Actions CI/CD]

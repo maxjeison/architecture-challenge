@@ -5,7 +5,7 @@ description: "Skill de infraestrutura (IaC Terraform/AWS) da solução Fluxo de 
 
 # infra-dev — Infra (IaC Terraform/AWS)
 
-> Skill neta de produto (filha de `verx-architecture-challenge-dev`). Repo:
+> Skill neta de produto (filha de `maxjeison-cashflow-dev`). Repo:
 > `repos/infra/`. Fonte da decisão: `docs/adrs/0012` (IaC/FinOps). Sem `apply`
 > — a mutação de estado de nuvem é sempre do usuário.
 
