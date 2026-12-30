@@ -1,0 +1,10 @@
+Feature: 2026-12-29-2-faxina-credibilidade
+Project: raiz
+Branch: eklus/faxina-credibilidade
+Description: Fatia 0 — Faxina de credibilidade
+Completed: 2026-12-29
+
+Stories:
+- [x] US-001: Renomear package `com.verx.cashflow` → `com.maxjeison.cashflow`
+- [x] US-002: README honesto + `.env.example` validado
+- [x] US-003: Arquivar ruído de processo
