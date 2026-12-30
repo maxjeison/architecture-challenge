@@ -9,7 +9,7 @@ in any form or by any means without express written permission.
 # AGENTS.md — Lançamentos (Microsserviço A · Escrita)
 
 > Repo de produto (`family: filho`). Herda de `verx-architecture-challenge-dev`
-> (projeto pai — raiz). Regras globais do motor: `<raiz>/AGENTS.md` (ralph-engine).
+> (projeto pai — raiz). Regras globais do motor: `<raiz>/AGENTS.md` (eklus-engine).
 
 ## Persona
 
@@ -110,7 +110,7 @@ in any form or by any means without express written permission.
   falhando `mvn test` com "conflicting versions detected". O provider é
   auto-detectado pelo surefire e o launcher é resolvido na versão **1.11.4**
   (alinhada ao JUnit 5.11.4 do BOM).
-- O cache offline BYOI (`.ralph/images/Dockerfile.test`) deve pré-aquecer AMBOS:
+- O cache offline BYOI (`.eklus/images/Dockerfile.test`) deve pré-aquecer AMBOS:
   `surefire-junit-platform:3.5.4` (provider, resolvido no runtime do `test`) e
   `junit-platform-launcher:1.11.4` (launcher alinhado). `go-offline`/`resolve-plugins`
   NÃO pré-aquecem esses artefatos.

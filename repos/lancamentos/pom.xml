@@ -148,7 +148,7 @@ in any form or by any means without express written permission.
                  `surefire-junit-platform` como plugin dependency — força
                  junit-platform-launcher 1.12.1 e conflita com o JUnit 5.11.4
                  (platform 1.11.4) do BOM; o launcher 1.11.4 deve estar no cache
-                 offline BYOI (ver .ralph/images/Dockerfile.test). -->
+                 offline BYOI (ver .eklus/images/Dockerfile.test). -->
             <!-- CDC — gera o teste do contrato a partir de src/test/resources/contracts.
                  O stub gerado não é consumido por B (sem Stub Runner de messaging). -->
             <plugin>

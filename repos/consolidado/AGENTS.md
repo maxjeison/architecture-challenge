@@ -9,7 +9,7 @@ in any form or by any means without express written permission.
 # AGENTS.md — Consolidado (Microsserviço B · Leitura)
 
 > Repo de produto (`family: filho`). Herda de `verx-architecture-challenge-dev`
-> (projeto pai — raiz). Regras globais do motor: `<raiz>/AGENTS.md` (ralph-engine).
+> (projeto pai — raiz). Regras globais do motor: `<raiz>/AGENTS.md` (eklus-engine).
 
 ## Persona
 
@@ -50,6 +50,12 @@ in any form or by any means without express written permission.
 - Health check do container consulta `GET /actuator/health`
   (`spring-boot-starter-actuator`, exposto em `application.yml`).
 - Compose completo em `docker-compose.yml` da raiz (build context `./repos/consolidado`).
+
+## Testes — cache offline BYOI
+
+- A imagem de teste offline BYOI vive no diretório canônico `.eklus/images/`
+  (`Dockerfile.test` + `recipes.json`, `recipe_id: test` → `mvn -o -B test`).
+  O diretório legado `.ralph/images/` foi removido — não reintroduzir.
 
 ## Logs estruturados e redação LGPD (ADR-0011)
 

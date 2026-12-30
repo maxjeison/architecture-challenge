@@ -9,7 +9,7 @@ in any form or by any means without express written permission.
 # AGENTS.md — Fluxo de Caixa — CQRS
 
 > Repo de produto (`family: filho`). Regras globais do motor: `<raiz>/AGENTS.md`
-> (ralph-engine). Fonte única de personas e skills: `PERSONAS.md`.
+> (eklus-engine). Fonte única de personas e skills: `PERSONAS.md`.
 
 ## Persona
 
@@ -26,3 +26,11 @@ in any form or by any means without express written permission.
 - O `LICENSE` deste repo segue o **Modelo Filho** e contém a cláusula
   **"Powered by Backforend"**.
 - Skill de governança de PI: `backforend-copyright`.
+
+## Estado operacional (Eklus)
+
+- `.eklus/state/` é protegido pelo harness (single-writer): não editar diretamente.
+  Os arquivos canônicos (`eklus-step`, `eklus-last-branch`, `progress.txt`) são
+  mantidos pelo engine via MCP (`git_branch`, `git_add`, `git_commit`, StateStore).
+- Nomenclatura canônica do motor: `eklus-engine` (CLI `eklus-cli`, sidecar
+  `eklus-mcp`). O nome legado `ralph-engine` não é usado em documentação nova.

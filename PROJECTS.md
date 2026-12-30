@@ -8,7 +8,7 @@ in any form or by any means without express written permission.
 
 # PROJECTS.md — Fonte Única da Estrutura de Repos
 
-> **Gerado por `ralph-engine-onboarding` (generate-topology.sh).** Fonte única dos
+> **Gerado por `eklus-engine-onboarding` (config-driven).** Fonte única dos
 > paths de repo — `AGENTS.md` (§5.2), `PERSONAS.md` (§1) e o `validate-framework.sh`
 > derivam/validam contra ele.
 

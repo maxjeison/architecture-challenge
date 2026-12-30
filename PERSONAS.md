@@ -8,7 +8,7 @@ in any form or by any means without express written permission.
 
 # PERSONAS.md — Centralized Persona Registry
 
-> **Gerado por `ralph-engine-onboarding` (generate-topology.sh).** Fonte única das personas.
+> **Gerado por `eklus-engine-onboarding` (config-driven).** Fonte única das personas.
 
 ---
 
@@ -16,7 +16,7 @@ in any form or by any means without express written permission.
 
 | Directory Path     | persona_id  | display_name | Activation Log |
 | ------------------ | ----------- | ------------ | -------------- |
-| `<raiz>/ia/ralph/` | `ralph`     | Ralph        | `[Contexto: Ralph — Autonomous Coding Agent]` |
+| `<raiz>/ia/eklus/` | `eklus`     | Eklus        | `[Contexto: Eklus — Autonomous Coding Agent]` |
 | `.` | `verx-architecture-challenge-dev` | Verx Architecture Challenge | `[Contexto: Verx Architecture Challenge — Java 21 · Spring Boot 3 · Kafka · PostgreSQL]` |
 | `repos/lancamentos/` | `lancamentos-dev` | Lançamentos (Escrita) | `[Contexto: Lançamentos (Escrita) — Java 21 · Spring Boot 3 · Kafka · PostgreSQL]` |
 | `repos/consolidado/` | `consolidado-dev` | Consolidado (Leitura) | `[Contexto: Consolidado (Leitura) — Java 21 · Spring Boot 3 · Kafka · PostgreSQL]` |
@@ -27,20 +27,23 @@ in any form or by any means without express written permission.
 ## 2. Loading Protocol
 
 > **Fonte única de resolução:** §1 (QUICK-LOOKUP). Protocolo completo no `AGENTS.md` global.
+>
+> O registro é gerado pelo `eklus-engine-onboarding` (config-driven); a persona `eklus`
+> resolve o runtime autônomo em `<raiz>/ia/eklus/` e o sidecar `eklus-mcp`.
 
 ---
 
 ## 3. Persona Entries
 
-### 3.1 ralph — Ralph (Autonomous Agent)
+### 3.1 eklus — Eklus (Autonomous Agent)
 
 | Field                     | Value |
 | ------------------------- | ----- |
-| **persona_id**            | `ralph` |
-| **display_name**          | Ralph |
-| **repo_path**             | `<raiz>/ia/ralph/` |
-| **active_skills**         | `ralph`, `prd`, `ralph-engine-onboarding` |
-| **activation_log_format** | `[Contexto: Ralph — Autonomous Coding Agent]` |
+| **persona_id**            | `eklus` |
+| **display_name**          | Eklus |
+| **repo_path**             | `<raiz>/ia/eklus/` |
+| **active_skills**         | `eklus`, `prd` |
+| **activation_log_format** | `[Contexto: Eklus — Autonomous Coding Agent]` |
 | **inheritance**           | Root — no parent |
 
 ### 3.2 verx-architecture-challenge-dev — Verx Architecture Challenge (Projeto Pai)
@@ -129,7 +132,7 @@ in any form or by any means without express written permission.
 
 **Skill Activation by Project (from `prd.json["project"]`):**
 
-> **FONTE DA VERDADE ÚNICA.** O campo `project` do frontmatter do PRD (2ª coluna) é a chave que o sidecar `ralph-mcp` e a skill `ralph` resolvem para ativar a cadeia de skills. Mantê-la em paridade com `ia/graphrag/repos.py`.
+> **FONTE DA VERDADE ÚNICA.** O campo `project` do frontmatter do PRD (2ª coluna) é a chave que o sidecar `eklus-mcp` e a skill `eklus` resolvem para ativar a cadeia de skills. Mantê-la em paridade com `ia/graphrag/repos.py`.
 
 | Repo afetado | `project` field | Skill Activation Chain |
 | ------------ | --------------- | ---------------------- |
