@@ -27,6 +27,9 @@ in any form or by any means without express written permission.
 ## 2. Loading Protocol
 
 > **Fonte única de resolução:** §1 (QUICK-LOOKUP). Protocolo completo no `AGENTS.md` global.
+>
+> O registro é gerado pelo `eklus-engine-onboarding` (config-driven); a persona `eklus`
+> resolve o runtime autônomo em `<raiz>/ia/eklus/` e o sidecar `eklus-mcp`.
 
 ---
 
