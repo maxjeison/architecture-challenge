@@ -1,0 +1,11 @@
+Feature: 2026-12-29-1-readequacao-cli-eklus
+Project: raiz
+Branch: eklus/readequacao-cli-eklus
+Description: Readequação da CLI `.ralph-engine` → `.eklus`
+Completed: 2026-12-29
+
+Stories:
+- [x] US-001: Estado operacional `.eklus/state/` migrado
+- [x] US-002: Imagens BYOI `.ralph/images` → `.eklus/images`
+- [x] US-003: PERSONAS.md e PROJECTS.md alinhados ao motor Eklus
+- [x] US-004: Referências `ralph-engine` → `eklus-engine` (docs)
